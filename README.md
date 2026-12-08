@@ -1,5 +1,7 @@
 # PixelForge-Icon
 
+> **Guide & Preview:** [amarnl.github.io/guides/pixelforge-icon.html](https://amarnl.github.io/guides/pixelforge-icon.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 > **Status:** Working CLI (`v0.1.0`) — Pure Python 3 standard library
 
 Zero-dependency multi-size PNG & Windows `.ico` app icon generator. Accepts an 8-bit RGB/RGBA PNG source or generates a crisp geometric icon procedurally.
