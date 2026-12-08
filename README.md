@@ -1,11 +1,21 @@
 # PixelForge-Icon
 
-> **Status:** Early Scaffold / Planning
+> **Status:** Working CLI (`v0.1.0`) — Pure Python 3 standard library
 
-One-click `.icns` (macOS), `.ico` (Windows), and Linux PNG app icon generator from a single SVG or high-res PNG.
+Zero-dependency multi-size PNG & Windows `.ico` app icon generator. Accepts an 8-bit RGB/RGBA PNG source or generates a crisp geometric icon procedurally.
 
-## Planned Features
+## Usage
 
-- Generates multi-size `.ico` (16–256px), `.icns` (iconset), and Linux `hicolor` PNGs
-- Optional rounded-squircle macOS padding & background tint
-- CLI + simple drag-and-drop UI
+```bash
+# Generate multi-size PNGs + app.ico procedurally
+python src/main.py --out ./icons_out --sizes 16,32,64,128,256 --accent "#f2b33d"
+
+# Resize an existing PNG into multi-size PNGs + app.ico
+python src/main.py --input logo.png --out ./icons_out
+```
+
+## Tests
+
+```bash
+python -m unittest discover -s tests
+```
